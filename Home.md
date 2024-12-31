@@ -13,32 +13,32 @@ PBO Packaging: Package your mods into .pbo files ready for deployment using DayZ
 Theming: Customize the application's appearance with multiple themes for a personalized experience.
 Music Player: Built-in music player to preview your audio files directly within the application.
 Logging and Error Handling: Comprehensive logging for monitoring operations and troubleshooting issues.
-Requirements
+
+## Requirements
 Before using MutatedModManager, ensure that your system meets the following requirements:
 
 Operating System: Windows 10 or later.
 DayZ Tools: Installed and configured. Download DayZ Tools
 Internet Connection: Required for authentication and downloading necessary components.
-GitHub Account: Needed to create and manage your user account for MutatedModManager.
 Installation
 Download the Executable:
 
 Visit the [MutatedModManager GitHub Releases](https://github.com/Drews-Tools/MutatedModManager/releases) page and download the latest MutatedModManager.exe file.
 
-Extract the Files:
+## Extract the Files:
 
 If the executable is part of a compressed archive (e.g., .zip), extract all contents to your desired installation directory, for example, C:\MutatedModManager.
 
-Launch the Application:
+## Launch the Application:
 
 Navigate to the installation directory and double-click on MutatedModManager.exe to launch the application.
 
-Getting Started
+### Getting Started
 Launching MutatedModManager
 Upon launching MutatedModManager, you will be greeted with a sleek and intuitive interface. The main window provides access to all the essential features required to manage your DayZ audio mods.
 
 Logging In
-Initial Launch:
+## Initial Launch:
 
 On the first launch, you'll need to create an account to access all features.
 
