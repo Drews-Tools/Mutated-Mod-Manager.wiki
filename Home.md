@@ -37,8 +37,7 @@ Navigate to the installation directory and double-click on MutatedModManager.exe
 Launching MutatedModManager
 Upon launching MutatedModManager, you will be greeted with a sleek and intuitive interface. The main window provides access to all the essential features required to manage your DayZ audio mods.
 
-Logging In
-## Initial Launch:
+## Logging In:
 
 On the first launch, you'll need to create an account to access all features.
 
@@ -49,7 +48,8 @@ Fill in the Username and Email fields.
 Click "Create Account".
 A randomly generated password will be provided. Ensure you store this password securely, as it won't be displayed again.
 After successful creation, return to the login screen.
-Logging In:
+
+### ## Logging In:
 
 Enter your Username/Email and Password.
 Optionally, check "Remember Me" to stay logged in on future launches.
@@ -127,89 +127,101 @@ Configuring Directories
 Click on the "Browse" button next to the DayZTools Directory field.
 Navigate to the installation path of DayZTools (e.g., C:\Program Files (x86)\Steam\steamapps\common\DayZTools).
 Select the directory to ensure MutatedModManager can access necessary executables.
-Source and Destination Directories:
+
+### Source and Destination Directories:
 
 Source Directory: Location where your MP3 files are stored.
 Destination Directory: Where converted OGG files and mod configurations will be saved.
 Use the "Browse" buttons to select the appropriate directories.
 Note: Ensure that the selected directories have the necessary read/write permissions to allow MutatedModManager to perform operations seamlessly.
 
-Generating Scripts and Packing PBO
-Initiate Script Generation:
+### Generating Scripts and Packing PBO:
 
 After adding all desired songs and configuring directories, click on the "Create" button.
-Review Warning:
+
+### Review Warning:
 
 A warning message will appear emphasizing the importance of using copyright-compliant material.
 Acknowledge the warning to proceed.
-Choose Packing Option:
+
+### Choose Packing Option:
 
 Continue with Pack: Converts your mod into a .pbo file using DayZTools.
 Continue without Packing: Generates scripts without packaging.
-PBO Packing Options:
+
+### PBO Packing Options:
 
 If you choose to pack, select between "Use Existing Key" or "Create New Key".
 Use Existing Key: Browse and select your existing .biprivatekey file.
 Create New Key: Enter a name for the new key to be generated.
-Process Completion:
+
+### Process Completion:
 
 A loading dialog will display the progress of the conversion and packaging process.
 Upon completion, you'll receive a success message.
-Access Packed Mod:
+
+## Access Packed Mod:
 
 The generated .pbo file will be located in your specified destination directory, ready for deployment in DayZ.
 Note: Properly managing your PBO keys is crucial for mod authentication and distribution. Ensure that your keys are securely stored and backed up.
 
-Theming and UI Customization
-MutatedModManager offers multiple themes to enhance your user experience:
+## Theming and UI Customization:
 
-Changing Themes:
+### Changing Themes:
 
 Navigate to the "Settings" section within the main interface.
 Select your preferred theme from the available options (e.g., Light, DarkGreen, DarkBlue, Purple).
-Applying Themes:
+
+### Applying Themes:
 
 Upon selection, the application's appearance will update immediately to reflect the chosen theme.
 Themes adjust background colors, text colors, and UI element styles for optimal visibility and aesthetics.
-Saving Preferences:
+
+### Saving Preferences:
 
 Your theme preference is saved automatically and will persist across sessions.
 To switch themes, simply revisit the "Settings" section and select a different option.
-Music Player
-MutatedModManager includes a built-in music player to help you preview your audio files:
 
-Selecting Music Directory:
+## Music Player:
+
+### Selecting Music Directory:
 
 In the "Music Player" section, browse and select the directory containing your .mp3, .ogg, or .wav files.
-Playback Controls:
+
+### Playback Controls:
 
 Play/Pause: Toggle playback of the selected track.
 Next/Previous: Navigate through your music library.
 Volume Control: Adjust the playback volume using the slider.
-Playback Features:
+
+### Playback Features:
 
 Continuous playback ensures that your music runs smoothly without interruptions.
 The player automatically transitions to the next track upon completion of the current one.
-Troubleshooting
-Encountering issues? Here are some common problems and their solutions:
 
-Authentication Failures:
+## Troubleshooting:
+
+### Authentication Failures:
 
 Issue: Unable to log in or create an account.
 Solution: Ensure that you have an active internet connection. If problems persist, contact support via the [GitHub Issues](https://github.com/Drews-Tools/MutatedModManager/issues) page.
-Missing DayZTools Executables:
+
+### Missing DayZTools Executables:
 
 Issue: Application reports missing executables in DayZTools directory.
 Solution: Verify that DayZTools is correctly installed. Reinstall if necessary and ensure that the path selected in MutatedModManager points to the correct installation directory.
-Audio Conversion Errors:
+
+### Audio Conversion Errors:
 
 Issue: Failed to convert MP3 to OGG.
 Solution: Check that your source directory contains valid .mp3 files. Ensure that you have sufficient permissions to read and write in the selected directories.
-PBO Packaging Failures:
+
+### PBO Packaging Failures:
 
 Issue: Errors during PBO packing process.
 Solution: Confirm that your DayZTools installation is functional. Ensure that the necessary keys are correctly selected and that the mod directory is properly configured.
-UI Glitches or Freezes:
+
+### UI Glitches or Freezes:
 
 Issue: Application becomes unresponsive or displays graphical glitches.
 Solution: Restart MutatedModManager. If the problem continues, ensure that your system meets the required specifications and that your graphics drivers are up to date.
@@ -218,48 +230,9 @@ For unresolved issues, please submit a detailed report on the [GitHub Issues](ht
 Contributing
 MutatedModManager is an open-source project, and contributions are welcome! Whether you're reporting bugs, suggesting features, or submitting code, your input helps improve the tool for everyone.
 
-Fork the Repository:
+## License
 
-Visit the [MutatedModManager GitHub Repository](https://github.com/Drews-Tools/MutatedModManager).
-Click the "Fork" button to create your own copy.
-Clone Your Fork:
-
-bash
-Copy code
-git clone https://github.com/your-username/MutatedModManager.git
-Create a Feature Branch:
-
-bash
-Copy code
-git checkout -b feature/YourFeatureName
-Commit Your Changes:
-
-bash
-Copy code
-git add .
-git commit -m "Add Your Feature Description"
-Push to Your Fork:
-
-bash
-Copy code
-git push origin feature/YourFeatureName
-Submit a Pull Request:
-
-Navigate to your fork on GitHub.
-Click "Compare & pull request".
-Provide a clear description of your changes and submit the pull request.
-Guidelines:
-
-Follow the existing code style and conventions.
-Ensure that your code passes all existing tests.
-Provide documentation or comments for complex changes.
-Be respectful and constructive in your interactions.
-License
-MutatedModManager is released under the MIT License.
+### MutatedModManager is released under the MIT License.
 
 Acknowledgements
-[PySide6](https://www.qt.io/): For providing the robust framework used in building the application's GUI.
-DayZ Community: For their invaluable resources and support in mod development.
-[OpenAI](https://openai.com/): For assistance in generating comprehensive documentation.
-Contact
-For support, feature requests, or any inquiries, please reach out via the [GitHub Issues](https://github.com/Drews-Tools/MutatedModManager/issues) page or contact the maintainer at support@drews-tools.com.
+FoX's Den DayZ Community: For their invaluable resources and support in mod development.
