@@ -60,7 +60,7 @@ Note: Authentication data is securely managed through GitHub's private repositor
 
 ### Adding a Single Song:
 
-Navigate to Add Song:
+Navigate to Add Song.
 
 In the main interface, click on the "Add Song" button to open the Add Song dialog.
 
@@ -71,19 +71,19 @@ Display Name: The name displayed in-game.
 Description: Brief description of the song.
 Soundset: Defines the sound characteristics.
 SoundShader: Links the audio file to the soundset.
-Texture: (Optional) Assign a custom texture if needed.
+Texture: Assign a custom texture if needed. (This is a Pro Feature)
 
 ### Select SoundShader:
 
 Use the SoundShader dropdown to select from available soundshaders.
 The Soundset field auto-populates based on the selected soundshader.
 
-Save the Song:
+### Save the Song:
 
 Click "Save" to add the song to your mod configuration.
 The song will appear in the main song list within MutatedModManager.
-Creating a Playlist
-Navigate to Playlist:
+
+### Navigate to Playlist:
 
 Click on the "Create Playlist" button to switch to the Playlist management interface.
 Fill in Playlist Details:
@@ -96,27 +96,33 @@ Configure Playlist Entries:
 Use the "Available SoundShaders" list to select multiple soundshaders.
 Click "Add Selected SoundShaders" to include them in the playlist.
 The selected entries will populate the Playlist Configuration section.
-Manage Playlist Entries:
+
+### Manage Playlist Entries:
 
 To remove an entry, select it from the playlist and click "Remove Selected".
-Save the Playlist:
+
+### Save the Playlist:
 
 Click "Save Playlist" to add the playlist to your mod configuration.
 The playlist will appear in the main song list within MutatedModManager.
 Editing Existing Entries
-Select an Entry:
+
+### Select an Entry:
 
 In the main song list, select the song or playlist you wish to edit.
-Edit Entry:
+
+### Edit Entry:
 
 Click on the "Edit Selected" button to open the Edit Song dialog.
 Modify the desired fields as needed.
-Save Changes:
+
+### Save Changes:
 
 After making the necessary changes, click "Save" to update the entry.
 The changes will reflect immediately in the main song list.
 Configuring Directories
-DayZTools Directory:
+
+## DayZTools Directory:
 
 Click on the "Browse" button next to the DayZTools Directory field.
 Navigate to the installation path of DayZTools (e.g., C:\Program Files (x86)\Steam\steamapps\common\DayZTools).
