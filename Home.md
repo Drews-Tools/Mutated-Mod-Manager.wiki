@@ -42,7 +42,7 @@ Logging In
 
 On the first launch, you'll need to create an account to access all features.
 
-Creating an Account:
+### Creating an Account:
 
 Click on the "Create Account" button.
 Fill in the Username and Email fields.
@@ -57,12 +57,14 @@ Click "Login".
 Upon successful authentication, you'll gain access to all functionalities of MutatedModManager.
 Note: Authentication data is securely managed through GitHub's private repository. Your credentials are never exposed or stored insecurely.
 
-Using MutatedModManager
-Adding a Single Song
+
+### Adding a Single Song:
+
 Navigate to Add Song:
 
 In the main interface, click on the "Add Song" button to open the Add Song dialog.
-Fill in Song Details:
+
+### Fill in Song Details:
 
 Class Name: Unique identifier for the song within the mod.
 Display Name: The name displayed in-game.
@@ -70,10 +72,12 @@ Description: Brief description of the song.
 Soundset: Defines the sound characteristics.
 SoundShader: Links the audio file to the soundset.
 Texture: (Optional) Assign a custom texture if needed.
-Select SoundShader:
+
+### Select SoundShader:
 
 Use the SoundShader dropdown to select from available soundshaders.
 The Soundset field auto-populates based on the selected soundshader.
+
 Save the Song:
 
 Click "Save" to add the song to your mod configuration.
